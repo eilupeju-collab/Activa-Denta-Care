@@ -1,0 +1,7 @@
+{
+  "name": "Activa Dental Care",
+  "description": "A professional, trust-focused dental booking platform with an AI-powered admin dashboard for content and appointment management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
